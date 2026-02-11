@@ -1,0 +1,9 @@
+{
+    "author": ["jaffar21"],
+    "description": "Epic minigame giveaways! First to answer in chat wins.",
+    "install_msg": "Thanks for installing Giveaway Minigames! Run `[p]help giveaway` to see available minigame types.",
+    "short": "First-to-answer chat minigame giveaways.",
+    "min_bot_version": "3.5.0",
+    "tags": ["giveaway", "minigame", "chat", "fun"],
+    "requirements": []
+}
